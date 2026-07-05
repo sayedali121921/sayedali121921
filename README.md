@@ -1,7 +1,7 @@
 # 💫 About Me:
-I'm building toward offensive security and AI security research, currently deep in systems-level C++ (sockets, threading, Qt) and low-level security tooling <br>
+I'm building toward offensive security and AI security research, currently im depply learning systems-level C++ (sockets, threading, Qt) and low-level security tooling <br>
 I'm looking to collaborate with cybersecurity students and mentors working in pentesting, malware analysis, or applied security research <br>
-I'm learning cybersecurity through hands-on projects — network security tools, secure system utilities, and hardware-level cryptography <br>
+I'm learning cybersecurity through hands-on projects network security tools, secure system utilities, and hardware-level cryptography <br>
 Ask me about C++ systems programming, network security tooling, or Linux internals <br>
 Fun fact: I'm a 2nd-semester Cybersecurity student building a 4-year self-designed curriculum alongside my degree
 
